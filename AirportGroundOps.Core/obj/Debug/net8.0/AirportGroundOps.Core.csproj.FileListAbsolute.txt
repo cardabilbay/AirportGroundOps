@@ -1,0 +1,12 @@
+/testbed/zed-base/AirportGroundOps.Core/obj/Debug/net8.0/AirportGroundOps.Core.GeneratedMSBuildEditorConfig.editorconfig
+/testbed/zed-base/AirportGroundOps.Core/obj/Debug/net8.0/AirportGroundOps.Core.AssemblyInfoInputs.cache
+/testbed/zed-base/AirportGroundOps.Core/obj/Debug/net8.0/AirportGroundOps.Core.AssemblyInfo.cs
+/testbed/zed-base/AirportGroundOps.Core/obj/Debug/net8.0/AirportGroundOps.Core.csproj.CoreCompileInputs.cache
+/testbed/zed-base/AirportGroundOps.Core/bin/Debug/net8.0/AirportGroundOps.Core.deps.json
+/testbed/zed-base/AirportGroundOps.Core/bin/Debug/net8.0/AirportGroundOps.Core.dll
+/testbed/zed-base/AirportGroundOps.Core/bin/Debug/net8.0/AirportGroundOps.Core.pdb
+/testbed/zed-base/AirportGroundOps.Core/obj/Debug/net8.0/AirportGroundOps.Core.dll
+/testbed/zed-base/AirportGroundOps.Core/obj/Debug/net8.0/refint/AirportGroundOps.Core.dll
+/testbed/zed-base/AirportGroundOps.Core/obj/Debug/net8.0/AirportGroundOps.Core.pdb
+/testbed/zed-base/AirportGroundOps.Core/obj/Debug/net8.0/ref/AirportGroundOps.Core.dll
+/testbed/zed-base/AirportGroundOps.Core/obj/Debug/net8.0/AirportGroundOps.Core.csproj.AssemblyReference.cache

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../buildMultiTargeting/AirportGroundOps.API.props" />
+</Project>

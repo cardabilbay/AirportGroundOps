@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "6tR3MGoGu2HwXi/BfO3G0Brm83752NljwFjPVwG4RA8=",
+  "Source": "AirportGroundOps.API",
+  "BasePath": "_content/AirportGroundOps.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
